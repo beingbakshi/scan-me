@@ -17,11 +17,8 @@ const Footer = () => {
               Simple, modern, and always accessible.
             </p>
             <div className="flex space-x-6">
-              <a href="#" className="text-gray-400 dark:text-zinc-500 hover:text-gray-600 dark:hover:text-zinc-300 transition-colors text-sm">
-                Twitter
-              </a>
-              <a href="#" className="text-gray-400 dark:text-zinc-500 hover:text-gray-600 dark:hover:text-zinc-300 transition-colors text-sm">
-                LinkedIn
+              <a href="https://www.instagram.com/quickdvc/" className="text-gray-400 dark:text-zinc-500 hover:text-gray-600 dark:hover:text-zinc-300 transition-colors text-sm">
+                Instagram
               </a>
             </div>
           </div>
